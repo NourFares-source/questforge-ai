@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+php-api/uploads/*
+!php-api/uploads/.gitkeep
+.venv/
+react-ui/.venv/
+node_modules/
+dist/
+php-api/.env
+php-api/cacert.pem
